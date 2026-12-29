@@ -1,0 +1,71 @@
+OpenCost UI, after the change (opencost/opencost-ui#355)
+UI commit: 4ca7004aef11b53642520a3a021f0832c5f284f8
+chart: opencost 2.5.37
+OpenCost image: ghcr.io/opencost/opencost:1.122.0@sha256:8e8f5ef74550f15878689de8ed57bafa3205e1a11e2f8c8b71f8f14b17ee65a1
+image ID: ghcr.io/opencost/opencost@sha256:8e8f5ef74550f15878689de8ed57bafa3205e1a11e2f8c8b71f8f14b17ee65a1
+demo pods:
+  agent-qbcg4
+  db-0
+  import-xhztb
+  web-2-7759c4f58-td7b7
+  web-5c685dc7f-55dh7
+
+allocation report, filter "Controller" is "web"
+  sent:        filter=controllerName:"web"
+  replies:     200 /allocation/compute
+  report:      web-5c685dc7f-55dh7
+  suggestions: web, web-2  (200, field=controllerName)
+
+allocation report, filter "Deployment" is "web"
+  sent:        filter=controllerKind:"deployment"+controllerName:"web"
+  replies:     200 /allocation/compute
+  report:      web-5c685dc7f-55dh7
+  suggestions: web, web-2  (200, field=controllerName, filter=controllerKind:"deployment")
+
+allocation report, filter "StatefulSet" is "db"
+  sent:        filter=controllerKind:"statefulset"+controllerName:"db"
+  replies:     200 /allocation/compute
+  report:      db-0
+  suggestions: db  (200, field=controllerName, filter=controllerKind:"statefulset")
+
+allocation report, filter "DaemonSet" is "agent"
+  sent:        filter=controllerKind:"daemonset"+controllerName:"agent"
+  replies:     200 /allocation/compute
+  report:      agent-qbcg4
+  suggestions: agent  (200, field=controllerName, filter=controllerKind:"daemonset")
+
+allocation report, filter "Job" is "import"
+  sent:        filter=controllerKind:"job"+controllerName:"import"
+  replies:     200 /allocation/compute
+  report:      import-xhztb
+  suggestions: import  (200, field=controllerName, filter=controllerKind:"job")
+
+allocation report, filter "Service" is "web"
+  sent:        filter=services:"web"
+  replies:     200 /allocation/compute
+  report:      web-5c685dc7f-55dh7
+  suggestions: none, no request is sent
+
+allocation report, filter "label:app.kubernetes.io/name" is "shop"
+  sent:        filter=label[app.kubernetes.io/name]:"shop"
+  replies:     200 /allocation/compute
+  report:      web-5c685dc7f-55dh7
+  suggestions: shop, shop-2  (200, field=label:app_kubernetes_io_name)
+
+cloudCost report, filter "Item" is "x"
+  sent:        filter=providerID:"x"
+  replies:     200 /cloudCost/status, 200 /cloudCost/view/graph, 200 /cloudCost/view/table, 200 /cloudCost/view/totals
+  report:      no rows
+  suggestions: none  (200, field=providerID)
+
+allocation report, filter "Namespace" is "demo"
+  sent:        filter=namespace:"demo"
+  replies:     200 /allocation/compute
+  report:      agent-qbcg4, db-0, import-xhztb, web-2-7759c4f58-td7b7, web-5c685dc7f-55dh7
+  suggestions: demo  (200, field=namespace)
+
+cloudCost report, filter "Service" is "x"
+  sent:        filter=service:"x"
+  replies:     200 /cloudCost/status, 200 /cloudCost/view/graph, 200 /cloudCost/view/table, 200 /cloudCost/view/totals
+  report:      no rows
+  suggestions: none  (200, field=service)

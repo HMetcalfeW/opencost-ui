@@ -1,0 +1,690 @@
+[
+  {
+    "layer": "allocation",
+    "filter": "Controller",
+    "pickerValue": "controller",
+    "typed": "web",
+    "report": {
+      "rows": [
+        "web-5c685dc7f-55dh7"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "controllerName:\"web\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "web-5c685dc7f-55dh7": {
+                  "controllerKind": "deployment",
+                  "controller": "web",
+                  "services": [
+                    "web"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "web",
+        "web-2"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerName",
+            "limit": 25,
+            "search": "web"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "web",
+                "web-2"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Deployment",
+    "pickerValue": "deployment",
+    "typed": "web",
+    "report": {
+      "rows": [
+        "web-5c685dc7f-55dh7"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "controllerKind:\"deployment\"+controllerName:\"web\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "web-5c685dc7f-55dh7": {
+                  "controllerKind": "deployment",
+                  "controller": "web",
+                  "services": [
+                    "web"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "web",
+        "web-2"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerName",
+            "limit": 25,
+            "search": "web",
+            "filter": "controllerKind:\"deployment\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "web",
+                "web-2"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "StatefulSet",
+    "pickerValue": "statefulset",
+    "typed": "db",
+    "report": {
+      "rows": [
+        "db-0"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "controllerKind:\"statefulset\"+controllerName:\"db\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "db-0": {
+                  "controllerKind": "statefulset",
+                  "controller": "db"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "db"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerName",
+            "limit": 25,
+            "search": "db",
+            "filter": "controllerKind:\"statefulset\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "db"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "DaemonSet",
+    "pickerValue": "daemonset",
+    "typed": "agent",
+    "report": {
+      "rows": [
+        "agent-qbcg4"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "controllerKind:\"daemonset\"+controllerName:\"agent\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "agent-qbcg4": {
+                  "controllerKind": "daemonset",
+                  "controller": "agent"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "agent"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerName",
+            "limit": 25,
+            "search": "agent",
+            "filter": "controllerKind:\"daemonset\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "agent"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Job",
+    "pickerValue": "job",
+    "typed": "import",
+    "report": {
+      "rows": [
+        "import-xhztb"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "controllerKind:\"job\"+controllerName:\"import\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "import-xhztb": {
+                  "controllerKind": "job",
+                  "controller": "import"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "import"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerName",
+            "limit": 25,
+            "search": "import",
+            "filter": "controllerKind:\"job\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "import"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Service",
+    "pickerValue": "service",
+    "typed": "web",
+    "report": {
+      "rows": [
+        "web-5c685dc7f-55dh7"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "services:\"web\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "web-5c685dc7f-55dh7": {
+                  "controllerKind": "deployment",
+                  "controller": "web",
+                  "services": [
+                    "web"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": []
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "label:app.kubernetes.io/name",
+    "pickerValue": "label:app.kubernetes.io/name",
+    "typed": "shop",
+    "report": {
+      "rows": [
+        "web-5c685dc7f-55dh7"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "label[app.kubernetes.io/name]:\"shop\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "web-5c685dc7f-55dh7": {
+                  "controllerKind": "deployment",
+                  "controller": "web",
+                  "services": [
+                    "web"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "shop",
+        "shop-2"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "label:app_kubernetes_io_name",
+            "limit": 25,
+            "search": "shop"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "shop",
+                "shop-2"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "cloudCost",
+    "filter": "Item",
+    "pickerValue": "item",
+    "typed": "x",
+    "report": {
+      "rows": [],
+      "requests": [
+        {
+          "path": "/cloudCost/status",
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": []
+          }
+        },
+        {
+          "path": "/cloudCost/view/graph",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "providerID:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": []
+          }
+        },
+        {
+          "path": "/cloudCost/view/table",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "providerID:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": null
+          }
+        },
+        {
+          "path": "/cloudCost/view/totals",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "providerID:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": null
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/cloudCost/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "providerID",
+            "limit": 25,
+            "search": "x"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Namespace",
+    "pickerValue": "namespace",
+    "typed": "demo",
+    "report": {
+      "rows": [
+        "agent-qbcg4",
+        "db-0",
+        "import-xhztb",
+        "web-2-7759c4f58-td7b7",
+        "web-5c685dc7f-55dh7"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "namespace:\"demo\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "agent-qbcg4": {
+                  "controllerKind": "daemonset",
+                  "controller": "agent"
+                },
+                "db-0": {
+                  "controllerKind": "statefulset",
+                  "controller": "db"
+                },
+                "import-xhztb": {
+                  "controllerKind": "job",
+                  "controller": "import"
+                },
+                "web-2-7759c4f58-td7b7": {
+                  "controllerKind": "deployment",
+                  "controller": "web-2"
+                },
+                "web-5c685dc7f-55dh7": {
+                  "controllerKind": "deployment",
+                  "controller": "web",
+                  "services": [
+                    "web"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "demo"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "namespace",
+            "limit": 25,
+            "search": "demo"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "demo"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "cloudCost",
+    "filter": "Service",
+    "pickerValue": "service",
+    "typed": "x",
+    "report": {
+      "rows": [],
+      "requests": [
+        {
+          "path": "/cloudCost/status",
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": []
+          }
+        },
+        {
+          "path": "/cloudCost/view/graph",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "service:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": []
+          }
+        },
+        {
+          "path": "/cloudCost/view/table",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "service:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": null
+          }
+        },
+        {
+          "path": "/cloudCost/view/totals",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "service:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": null
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/cloudCost/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "service",
+            "limit": 25,
+            "search": "x"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  }
+]

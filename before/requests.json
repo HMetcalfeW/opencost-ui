@@ -1,0 +1,568 @@
+[
+  {
+    "layer": "allocation",
+    "filter": "Controller",
+    "pickerValue": "controller",
+    "typed": "web",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "controller:\"web\""
+          },
+          "status": 400,
+          "reply": {
+            "code": 400,
+            "data": null,
+            "message": "bad request - invalid filter: parsing filter: 1 error occurred:\n\t* at 'controller': expect filter field\n\n"
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "web",
+        "web-2"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerName",
+            "limit": 25,
+            "search": "web"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "web",
+                "web-2"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Deployment",
+    "pickerValue": "deployment",
+    "typed": "web",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "deployment:\"web\""
+          },
+          "status": 400,
+          "reply": {
+            "code": 400,
+            "data": null,
+            "message": "bad request - invalid filter: parsing filter: 1 error occurred:\n\t* at 'deployment': expect filter field\n\n"
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerKind",
+            "limit": 25,
+            "search": "web"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "StatefulSet",
+    "pickerValue": "statefulset",
+    "typed": "db",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "statefulset:\"db\""
+          },
+          "status": 400,
+          "reply": {
+            "code": 400,
+            "data": null,
+            "message": "bad request - invalid filter: parsing filter: 1 error occurred:\n\t* at 'statefulset': expect filter field\n\n"
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerKind",
+            "limit": 25,
+            "search": "db"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "DaemonSet",
+    "pickerValue": "daemonset",
+    "typed": "agent",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "daemonset:\"agent\""
+          },
+          "status": 400,
+          "reply": {
+            "code": 400,
+            "data": null,
+            "message": "bad request - invalid filter: parsing filter: 1 error occurred:\n\t* at 'daemonset': expect filter field\n\n"
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerKind",
+            "limit": 25,
+            "search": "agent"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Job",
+    "pickerValue": "job",
+    "typed": "import",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "job:\"import\""
+          },
+          "status": 400,
+          "reply": {
+            "code": 400,
+            "data": null,
+            "message": "bad request - invalid filter: parsing filter: 1 error occurred:\n\t* at 'job': expect filter field\n\n"
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "controllerKind",
+            "limit": 25,
+            "search": "import"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Service",
+    "pickerValue": "service",
+    "typed": "web",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "service:\"web\""
+          },
+          "status": 400,
+          "reply": {
+            "code": 400,
+            "data": null,
+            "message": "bad request - invalid filter: parsing filter: 1 error occurred:\n\t* at 'service': expect filter field\n\n"
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": []
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "label:app.kubernetes.io/name",
+    "pickerValue": "label:app.kubernetes.io/name",
+    "typed": "shop",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "label:app.kubernetes.io/name:\"shop\""
+          },
+          "status": 400,
+          "reply": {
+            "code": 400,
+            "data": null,
+            "message": "bad request - invalid filter: lexing filter: 3 errors occurred:\n\t* unexpected character '.' at position 9\n\t* unexpected character '.' at position 20\n\t* unexpected character '/' at position 23\n\n"
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "label:app.kubernetes.io/name",
+            "limit": 25,
+            "search": "shop"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "cloudCost",
+    "filter": "Item",
+    "pickerValue": "item",
+    "typed": "x",
+    "report": {
+      "error": "Request failed with status code 400",
+      "requests": [
+        {
+          "path": "/cloudCost/status",
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": []
+          }
+        },
+        {
+          "path": "/cloudCost/view/graph",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "item:\"x\"",
+            "limit": 1000
+          },
+          "status": 400,
+          "reply": "invalid 'filter' parameter: parsing filter: 1 error occurred:\n\t* at 'item': expect filter field\n\n\n"
+        },
+        {
+          "path": "/cloudCost/view/table",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "item:\"x\"",
+            "limit": 1000
+          },
+          "status": 400,
+          "reply": "invalid 'filter' parameter: parsing filter: 1 error occurred:\n\t* at 'item': expect filter field\n\n\n"
+        },
+        {
+          "path": "/cloudCost/view/totals",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "item:\"x\"",
+            "limit": 1000
+          },
+          "status": 400,
+          "reply": "invalid 'filter' parameter: parsing filter: 1 error occurred:\n\t* at 'item': expect filter field\n\n\n"
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": []
+    }
+  },
+  {
+    "layer": "allocation",
+    "filter": "Namespace",
+    "pickerValue": "namespace",
+    "typed": "demo",
+    "report": {
+      "rows": [
+        "agent-sznrv",
+        "db-0",
+        "import-2tz5j",
+        "web-2-7759c4f58-88z68",
+        "web-5c685dc7f-tms7h"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/compute",
+          "params": {
+            "window": "today",
+            "aggregate": "pod",
+            "includeIdle": true,
+            "metrics": "totalCost",
+            "accumulate": "day",
+            "filter": "namespace:\"demo\""
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": [
+              {
+                "agent-sznrv": {
+                  "controllerKind": "daemonset",
+                  "controller": "agent"
+                },
+                "db-0": {
+                  "controllerKind": "statefulset",
+                  "controller": "db"
+                },
+                "import-2tz5j": {
+                  "controllerKind": "job",
+                  "controller": "import"
+                },
+                "web-2-7759c4f58-88z68": {
+                  "controllerKind": "deployment",
+                  "controller": "web-2"
+                },
+                "web-5c685dc7f-tms7h": {
+                  "controllerKind": "deployment",
+                  "controller": "web",
+                  "services": [
+                    "web"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [
+        "demo"
+      ],
+      "requests": [
+        {
+          "path": "/allocation/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "namespace",
+            "limit": 25,
+            "search": "demo"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": [
+                "demo"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "layer": "cloudCost",
+    "filter": "Service",
+    "pickerValue": "service",
+    "typed": "x",
+    "report": {
+      "rows": [],
+      "requests": [
+        {
+          "path": "/cloudCost/status",
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": []
+          }
+        },
+        {
+          "path": "/cloudCost/view/graph",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "service:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": []
+          }
+        },
+        {
+          "path": "/cloudCost/view/table",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "service:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": null
+          }
+        },
+        {
+          "path": "/cloudCost/view/totals",
+          "params": {
+            "window": "today",
+            "aggregate": "provider",
+            "costMetric": "AmortizedNetCost",
+            "accumulate": "day",
+            "filter": "service:\"x\"",
+            "limit": 1000
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": null
+          }
+        }
+      ]
+    },
+    "suggestions": {
+      "values": [],
+      "requests": [
+        {
+          "path": "/cloudCost/autocomplete",
+          "params": {
+            "window": "today",
+            "field": "service",
+            "limit": 25,
+            "search": "x"
+          },
+          "status": 200,
+          "reply": {
+            "code": 200,
+            "data": {
+              "data": []
+            }
+          }
+        }
+      ]
+    }
+  }
+]
